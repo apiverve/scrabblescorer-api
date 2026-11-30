@@ -1,6 +1,6 @@
 name: apiverve_scrabblescorer
 description: "Scrabble Word Scorer calculates the official Scrabble score for any word across five languages. It provides the total base points, letter count, and point values for each individual letter."
-version: 1.2.6
+version: 1.2.7
 homepage: https://apiverve.com/marketplace/scrabblescorer?utm_source=dart&utm_medium=referral&utm_content=homepage
 repository: https://github.com/apiverve/scrabblescorer-api/tree/main/dart
 
